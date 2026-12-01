@@ -5,6 +5,7 @@
 ## Pages
 
 - [Use Jin AI | Guides for Teams Using a Proactive AI Assistant](https://usejinai.com/): Practical guides for using an AI assistant that prepares repetitive work: meeting prep, weekly updates, follow-ups, and admin controls, organized by role and task.
+- [How to Use AI Agents in B2B Marketing | usejinai](https://usejinai.com/guides/ai-agents-in-marketing/): What AI agents can do for a B2B marketing team, how they differ from marketing automation, how to start with one campaign, and where to keep a human in the loop.
 - [How to Use an AI Assistant That Prepares Work Before You Ask | usejinai](https://usejinai.com/guides/proactive-ai-assistant/): What a proactive AI assistant is, how to start in four steps, examples by role, and answers to common questions. A practical guide from the Jin AI team.
 - [All guides](https://usejinai.com/guides/): Index by role, task, and for admins
 - [How to Stop Preparing for Meetings by Hand](https://usejinai.com/guides/meeting-prep/): Briefs and agendas built from the conversations that led up to the meeting.
