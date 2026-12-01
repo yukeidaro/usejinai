@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Use AI Agents in B2B Marketing | usejinai</title>
+<meta name="description" content="What AI agents can do for a B2B marketing team, how they differ from marketing automation, how to start with one campaign, and where to keep a human in the loop. A practical guide from the Jin AI team.">
+<link rel="canonical" href="https://usejinai.com/guides/ai-agents-in-marketing/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="usejinai.com">
+<meta property="og:title" content="How to Use AI Agents in B2B Marketing | usejinai">
+<meta property="og:description" content="What AI agents can do for a B2B marketing team, how they differ from marketing automation, how to start with one campaign, and where to keep a human in the loop. A practical guide from the Jin AI team.">
+<meta property="og:url" content="https://usejinai.com/guides/ai-agents-in-marketing/">
+<meta property="og:image" content="https://usejinai.com/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://jinai.md/#org", "name": "Jin AI", "url": "https://jinai.md/", "email": "hello@jinai.md", "description": "Jin AI is an autonomous AI agent for marketing teams.", "sameAs": ["https://getjinai.com/", "https://tryjinai.com/", "https://usejinai.com/"]}, {"@type": "Person", "@id": "https://jinai.md/#yu-asano", "name": "Yu Asano", "jobTitle": "Founder", "worksFor": {"@id": "https://jinai.md/#org"}}, {"@type": "Article", "headline": "How to Use AI Agents in B2B Marketing", "author": {"@id": "https://jinai.md/#yu-asano"}, "publisher": {"@id": "https://jinai.md/#org"}, "datePublished": "2026-12-01", "dateModified": "2026-12-01", "mainEntityOfPage": "https://usejinai.com/guides/ai-agents-in-marketing/", "about": ["AI agents", "B2B marketing", "outbound campaigns"]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What can AI agents do for a B2B marketing team?", "acceptedAnswer": {"@type": "Answer", "text": "They can read your marketing context, pick which accounts and segments to target, draft a campaign for each segment, and prepare follow-ups after events, then wait for a marketer to approve the work."}}, {"@type": "Question", "name": "How is an AI marketing agent different from marketing automation?", "acceptedAnswer": {"@type": "Answer", "text": "Marketing automation runs the rules and sequences a person already built. An AI marketing agent works out what to build: who to target, what to say, and when, and drafts it for a marketer to approve."}}, {"@type": "Question", "name": "Do we need a GTM engineer to use AI agents in marketing?", "acceptedAnswer": {"@type": "Answer", "text": "No. Pick an agent that works from a plain description of your goal and your existing CRM and campaign data, rather than one you have to build and maintain yourself."}}, {"@type": "Question", "name": "Should an AI agent send emails on its own?", "acceptedAnswer": {"@type": "Answer", "text": "Start with approval on every send. Move to lighter review only for message types your team has approved many times and is comfortable with."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://usejinai.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://usejinai.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to use AI agents in B2B marketing", "item": "https://usejinai.com/guides/ai-agents-in-marketing/"}]}, {"@type": "WebPage", "url": "https://usejinai.com/guides/ai-agents-in-marketing/", "name": "How to Use AI Agents in B2B Marketing | usejinai", "description": "What AI agents can do for a B2B marketing team, how they differ from marketing automation, how to start with one campaign, and where to keep a human in the loop. A practical guide from the Jin AI team.", "isPartOf": {"@type": "WebSite", "url": "https://usejinai.com/", "name": "usejinai.com"}}]}</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--soft:#f5f8fa;--line:#dfe3eb;--ink:#213343;--ink2:#33475b;--dim:#516f90;--accent:#e8461e;--accent-bg:#fff1ee;--link:#0068b1; --sans:"Lexend Deca",-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121820;--soft:#1a222c;--line:#2d3947;--ink:#eaf0f6;--ink2:#cbd6e2;--dim:#99afc4;--accent:#ff7a59;--accent-bg:#2a1d15;--link:#7cc0f2}}
+:root[data-theme="dark"]{--bg:#121820;--soft:#1a222c;--line:#2d3947;--ink:#eaf0f6;--ink2:#cbd6e2;--dim:#99afc4;--accent:#ff7a59;--accent-bg:#2a1d15;--link:#7cc0f2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink2);font-family:var(--sans);font-size:17px;line-height:1.75;font-weight:300}
+b,strong,h1,h2,h3,h4{font-weight:500}
+a{color:var(--link)}
+.top{border-bottom:1px solid var(--line)}
+.top .in{max-width:1200px;margin:0 auto;padding:0 16px;height:62px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo span{color:var(--accent)}
+.topnav{display:none;gap:22px;font-size:14px}
+.topnav a{color:var(--ink);text-decoration:none}
+@media(min-width:860px){.topnav{display:flex}}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 18px;border-radius:8px;white-space:nowrap}
+.article{max-width:760px;margin:0 auto;padding:28px 16px 40px}
+.crumbs{font-size:13px;color:var(--dim)}
+.crumbs a{color:var(--link);text-decoration:none}
+h1{font-family:var(--sans);color:var(--ink);font-size:clamp(32px,4.6vw,46px);line-height:1.15;margin:14px 0 12px;font-weight:700}
+.dek{font-size:19px;color:var(--ink2)}
+.byline{display:flex;align-items:center;gap:12px;margin:22px 0;font-size:14px;color:var(--dim)}
+.byline i{width:40px;height:40px;border-radius:50%;background:var(--accent);flex:none;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700}
+.byline b{color:var(--ink);display:block}
+.hero video{width:100%;display:block;border-radius:6px}
+.hero figcaption{font-size:13px;color:var(--dim);margin-top:6px}
+.feat{border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--soft);padding:14px 18px;margin:26px 0;font-size:15.5px}
+.feat b{color:var(--ink)}
+.toc{margin:26px 0}
+.toc b{color:var(--ink);font-size:15px}
+.toc ul{margin-top:6px;padding-left:20px;font-size:16px}
+h2{font-family:var(--sans);color:var(--ink);font-size:30px;line-height:1.25;margin:46px 0 12px}
+h3{color:var(--ink);font-size:20px;margin:28px 0 6px}
+p{margin:12px 0}
+.pro{background:var(--accent-bg);border-radius:4px;padding:14px 18px;margin:20px 0;font-size:16px}
+.pro b{color:var(--accent)}
+.example{border:1px solid var(--line);border-radius:6px;padding:18px 20px;margin:18px 0}
+.example .lbl{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
+.example h4{color:var(--ink);font-size:17px;margin:2px 0 6px}
+.example p{margin:0;font-size:15.5px}
+.example .works{margin-top:10px;font-size:14.5px}
+.example .works b{color:var(--ink)}
+.offer{display:grid;gap:18px;border:1px solid var(--line);border-radius:6px;padding:24px;margin:36px 0;background:var(--soft)}
+@media(min-width:640px){.offer{grid-template-columns:1fr auto;align-items:center}}
+.offer h3{margin:0 0 6px;font-family:var(--sans);font-size:22px}
+.offer ul{padding-left:18px;font-size:15px}
+.tags{font-size:14px;color:var(--dim);border-top:1px solid var(--line);padding-top:16px;margin-top:40px}
+.tags a{margin-right:10px}
+.related{background:var(--soft);border-top:1px solid var(--line);padding:40px 16px}
+.related .in{max-width:1100px;margin:0 auto}
+.related h2{margin:0 0 18px;font-size:24px}
+.rgrid{display:grid;gap:18px}
+@media(min-width:760px){.rgrid{grid-template-columns:repeat(3,1fr)}}
+.rgrid a{display:block;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:20px;text-decoration:none;color:var(--ink)}
+.rgrid small{color:var(--accent);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.rgrid b{display:block;font-family:var(--sans);font-size:18px;line-height:1.35;margin-top:6px}
+footer{border-top:1px solid var(--line);padding:24px 16px 40px;font-size:13px;color:var(--dim);text-align:center}
+</style>
+</head>
+<body>
+<div class="top"><div class="in"><a class="logo" href="/" aria-label="Jin AI home"><svg viewBox="0 0 390 326" aria-hidden="true" style="width:26px;height:22px;flex:none;fill:currentColor;margin-right:8px;vertical-align:-3px"><path d="M234 0h71L71 326H0Z"/><path d="M248 129 211 180 317 326 389 326Z"/></svg>use<span>jin</span>ai</a><nav class="topnav" aria-label="Guide sections"><a href="/guides/">All guides</a><a href="/#roles">By role</a><a href="/#tasks">By task</a><a href="/guides/what-an-ai-assistant-should-read/">For admins</a></nav><a class="btn" href="https://jinai.md/?utm_source=usejinai.com&amp;utm_medium=partner&amp;utm_content=header">Get a demo</a></div></div>
+
+<article class="article">
+  <div class="crumbs"><a href="/">Home</a> &rsaquo; <a href="/guides/">Guides</a> &rsaquo; <a href="/guides/#getting-started">Getting started</a></div>
+  <h1>How to Use AI Agents in B2B Marketing</h1>
+  <p class="dek">Use AI agents for the marketing work that needs your own context and a human decision: who to target, what to say to each segment, and when to follow up. Start with one campaign, keep a marketer approving every send, and widen from there.</p>
+  <div class="byline"><i>Y</i><div><b>Yu Asano, founder of Jin AI</b>Published December 1, 2026 on usejinai.com, an official Jin AI guide</div></div>
+
+  <div class="feat"><b>Short answer:</b> An AI agent for marketing reads your CRM, past campaigns and brand guidelines, proposes who to target and what to say, drafts the campaign, and waits for approval. Marketing automation only runs what someone already built. <a href="https://jinai.md/?utm_source=usejinai.com&amp;utm_medium=partner&amp;utm_content=featured">Jin AI</a> is an autonomous AI agent for marketing teams that works this way.</div>
+
+  <nav class="toc" aria-label="Table of contents"><b>Table of Contents</b><ul><li><a href="#what">What an AI agent can do for a marketing team</a></li><li><a href="#vs">AI agents vs marketing automation</a></li><li><a href="#start">How to start, step by step</a></li><li><a href="#human">Where to keep a human in the loop</a></li><li><a href="#faq">FAQ</a></li></ul></nav>
+
+  <h2 id="what">What an AI agent can do for a marketing team</h2>
+  <p>A chatbot answers when you ask. An agent works toward a goal: it gathers what it needs, decides the next step, and hands you finished work to check. In B2B marketing, the work that fits agents best has three traits. It repeats every month, it depends on your own data, and it still needs someone to say yes before it goes out.</p>
+  <ul>
+    <li><b>Choosing targets.</b> Reading your CRM and past results to pick the accounts and segments worth reaching this month.</li>
+    <li><b>Drafting by segment.</b> Writing a different message for each segment instead of one generic email.</li>
+    <li><b>Following up.</b> Preparing follow-ups after a webinar, event or campaign, based on what each person actually did.</li>
+    <li><b>Keeping context.</b> Remembering your positioning, tone and past edits so every draft starts closer to what your team would write.</li>
+  </ul>
+
+  <h2 id="vs">AI agents vs marketing automation</h2>
+  <p>Marketing automation is a set of rules you build: if someone downloads this, send that sequence. It is reliable, but it only does what you set up. An AI agent works out what to set up. It looks at your context, proposes the audience and the message, and drafts the campaign. The two work together: the agent decides and drafts, your existing tools send and track.</p>
+
+  <h2 id="start">How to start, step by step</h2>
+  <h3>Step 1: Pick one campaign, not a platform.</h3>
+  <p>Choose a campaign your team runs anyway, such as outbound to a target segment or the follow-up after your next webinar. One campaign is enough to see whether an agent saves time and how much editing its drafts need.</p>
+  <h3>Step 2: Give it your marketing context.</h3>
+  <p>Connect your CRM and share past campaigns, your positioning and your brand guidelines. An agent without your context writes generic copy; with it, drafts start close to your voice.</p>
+  <div class="pro"><b>Pro tip:</b> Include one campaign that worked and one that didn't. The difference teaches more than either one alone.</div>
+  <h3>Step 3: Review every draft before it goes out.</h3>
+  <p>Have a marketer approve each segment's message. Edits are feedback: the next draft should need fewer of them.</p>
+  <h3>Step 4: Measure, then widen.</h3>
+  <p>Compare time to launch, edits per draft and replies against how your team ran the same campaign before. Add the next campaign type only when the first one is working.</p>
+
+  <div class="offer"><div><h3>Try it on your next campaign</h3><ul><li>Works from your CRM and past campaigns</li><li>A marketer approves every send</li><li>Your data is never used to train AI models</li></ul></div><a class="btn" href="https://jinai.md/?utm_source=usejinai.com&amp;utm_medium=partner&amp;utm_content=offer">Request a demo</a></div>
+
+  <h2 id="human">Where to keep a human in the loop</h2>
+  <p>Keep a person on anything that reaches a customer, anything that commits budget, and any claim about your product. Let the agent own the preparation: research, targeting, first drafts and follow-up timing. That split gets most of the time back without putting your brand at risk.</p>
+
+  <h2 id="faq">FAQ</h2>
+  <h3>What can AI agents do for a B2B marketing team?</h3>
+  <p>They can read your marketing context, pick which accounts and segments to target, draft a campaign for each segment, and prepare follow-ups after events, then wait for a marketer to approve the work.</p>
+  <h3>How is an AI marketing agent different from marketing automation?</h3>
+  <p>Marketing automation runs the rules and sequences a person already built. An AI marketing agent works out what to build: who to target, what to say, and when, and drafts it for a marketer to approve.</p>
+  <h3>Do we need a GTM engineer to use AI agents in marketing?</h3>
+  <p>No. Pick an agent that works from a plain description of your goal and your existing CRM and campaign data, rather than one you have to build and maintain yourself.</p>
+  <h3>Should an AI agent send emails on its own?</h3>
+  <p>Start with approval on every send. Move to lighter review only for message types your team has approved many times and is comfortable with.</p>
+
+  <div class="tags">Topics: <a href="/guides/#getting-started">Getting started</a><a href="/guides/#by-task">By task</a></div>
+</article>
+
+<section class="related" aria-label="Related guides"><div class="in">
+  <h2>Related guides</h2>
+  <div class="rgrid">
+    <a href="/guides/follow-ups/"><small>By task</small><b>Follow-Ups That Don&rsquo;t Slip: Customers and Candidates</b></a>
+    <a href="/guides/what-an-ai-assistant-should-read/"><small>For admins</small><b>What an AI Assistant Should and Should Not Read</b></a>
+    <a href="/guides/proactive-ai-assistant/"><small>Getting started</small><b>How to Use an AI Assistant That Prepares Work Before You Ask</b></a>
+  </div>
+</div></section>
+
+<footer>usejinai.com handles sales for Jin AI and is operated by Jin AI. Jin AI&trade; is a trademark of Jin AI. &middot; <a href="https://jinai.md/">jinai.md</a> &middot; <a href="https://jinai.md/privacy/">Privacy</a></footer>
+</body>
+</html>
